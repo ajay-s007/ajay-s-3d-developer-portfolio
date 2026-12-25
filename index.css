@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html{scroll-behavior:smooth}
+body{background:#050204;color:#f6eef0;font-family:Outfit,system-ui,sans-serif}
+.glass{background:rgba(255,255,255,.04);border:1px solid rgba(255,35,80,.3);backdrop-filter:blur(8px);border-radius:14px}
+.glow{box-shadow:0 0 40px rgba(255,20,70,.45)}
